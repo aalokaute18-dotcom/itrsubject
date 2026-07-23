@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enter Your Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #362f2f;
+            color: aliceblue;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+            color:#faf7f7;
+            font-style: oblique;
+            font-weight: bold;
+            text-decoration-color: #179aa6;
+            
+        }
+        input:hover, input:focus  {
+        transform: scale(1.03); /* transform scale */
+        box-shadow: 0 12px 30px #9de6ec; 
+    
+}
+
+        button {
+            padding: 8px 15px;
+            cursor: pointer;
+            color: #0f0404;
+        }
+
+        #result {
+            margin-top: 20px;
+            padding: 10px;
+            border: 1px solid #000000;
+            background-color: #eaa4a4;
+            width: fit-content;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Enter Your Details</h2>
+
+    <input type="text" id="firstName" placeholder="Enter First Name" >
+    <br>
+    <br>
+    <input type="text" id="lastName" placeholder="Enter Last Name">
+    <br>
+    <br>
+    <button onclick="generateFullName()">Generate Full Name</button>
+    <br>
+    <br>
+    <div id="result"></div>
+
+    <script>
+        function generateFullName() {
+            const firstName = document.getElementById("firstName").value.trim();
+            const lastName = document.getElementById("lastName").value.trim();
+
+            const fullName = `${firstName} ${lastName}`.trim();
+
+            document.getElementById("result").textContent = "Full Name: " + fullName;
+        }
+    </script>
+
+</body>
+</html>

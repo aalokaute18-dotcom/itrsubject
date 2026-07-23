@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AquaMart — Products</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body id="top">
+  <div class="site">
+    <header class="header">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html">AquaMart</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <div id="nav-links" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html" aria-current="page">Products</a>
+          <a href="cart.html">Cart</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section" aria-labelledby="catalog-heading">
+        <h2 id="catalog-heading">Product Catalog</h2>
+
+        <div class="filters" role="toolbar" aria-label="Filters">
+          <button class="filter" aria-pressed="false">All</button>
+          <button class="filter" aria-pressed="false">Drinkware</button>
+          <button class="filter" aria-pressed="false">Lunch</button>
+          <button class="filter" aria-pressed="false">Eco</button>
+          <button class="filter" aria-pressed="false">Sale</button>
+        </div>
+
+        <div class="grid">
+          <!-- 8 product cards example -->
+          <!-- Reuse .card structure; vary images and titles -->
+          <!-- Card examples -->
+          <article class="card">
+            <div class="card-media"><img src="assets/product-1.jpg" alt="Hydro Flask 21oz in teal" /></div>
+            <div class="card-body">
+              <h3>Hydro Flask 21oz</h3>
+              <p class="price">$29.99</p>
+              <div class="card-actions">
+                <button class="btn">Add to Cart</button>
+                <button class="btn">Wishlist</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media"><img src="assets/product-2.jpg" alt="Insulated Lunch Box" /></div>
+            <div class="card-body">
+              <h3>Insulated Lunch Box</h3>
+              <p class="price">$24.50</p>
+              <div class="card-actions">
+                <button class="btn">Add to Cart</button>
+                <button class="btn">Wishlist</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media"><img src="assets/product-3.jpg" alt="Eco Bamboo Cutlery Set" /></div>
+            <div class="card-body">
+              <h3>Bamboo Cutlery Set</h3>
+              <p class="price">$12.00</p>
+              <div class="card-actions">
+                <button class="btn">Add to Cart</button>
+                <button class="btn">Wishlist</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media"><img src="assets/product-4.jpg" alt="Steel Straw Pack" /></div>
+            <div class="card-body">
+              <h3>Steel Straw Pack</h3>
+              <p class="price">$7.99</p>
+              <div class="card-actions">
+                <button class="btn">Add to Cart</button>
+                <button class="btn">Wishlist</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media"><img src="assets/product-5.jpg" alt="Glass Food Containers Set" /></div>
+            <div class="card-body">
+              <h3>Glass Containers</h3>
+              <p class="price">$34.99</p>
+              <div class="card-actions">
+                <button class="btn">Add to Cart</button>
+                <button class="btn">Wishlist</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media"><img src="assets/product-6.jpg" alt="Collapsible Bottle" /></div>
+            <div class="card-body">
+              <h3>Collapsible Bottle</h3>
+              <p class="price">$15.00</p>
+              <div class="card-actions">
+                <button class="btn">Add to Cart</button>
+                <button class="btn">Wishlist</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media"><img src="assets/product-7.jpg" alt="Travel Mug 12oz" /></div>
+            <div class="card-body">
+              <h3>Travel Mug 12oz</h3>
+              <p class="price">$18.20</p>
+              <div class="card-actions">
+                <button class="btn">Add to Cart</button>
+                <button class="btn">Wishlist</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media"><img src="assets/product-8.jpg" alt="Lunch Tote" /></div>
+            <div class="card-body">
+              <h3>Lunch Tote</h3>
+              <p class="price">$22.00</p>
+              <div class="card-actions">
+                <button class="btn">Add to Cart</button>
+                <button class="btn">Wishlist</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 AquaMart — Built with semantic HTML, responsive CSS Grid & Flexbox.</p>
+    </footer>
+  </div>
+
+  <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

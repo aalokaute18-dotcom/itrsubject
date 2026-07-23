@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AquaMart — Cart</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body id="top">
+  <div class="site">
+    <header class="header">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html">AquaMart</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <div id="nav-links" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="cart.html" aria-current="page">Cart</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section" aria-labelledby="cart-heading">
+        <h2 id="cart-heading">Your Cart</h2>
+
+        <div class="cart">
+          <div class="cart-list">
+            <!-- Cart item -->
+            <article class="cart-item" data-price="29.99">
+              <img src="assets/product-1.jpg" alt="Hydro Flask 21oz in teal" width="80" height="80" />
+              <div>
+                <h3>Hydro Flask 21oz</h3>
+                <div class="qty" aria-label="Quantity for Hydro Flask 21oz">
+                  <button type="button" data-act="minus" aria-label="Decrease quantity">−</button>
+                  <input type="number" min="1" max="99" value="1" aria-label="Quantity" />
+                  <button type="button" data-act="plus" aria-label="Increase quantity">+</button>
+                </div>
+              </div>
+              <div>
+                <strong class="line-total">$29.99</strong>
+              </div>
+            </article>
+
+            <article class="cart-item" data-price="24.50">
+              <img src="assets/product-2.jpg" alt="Insulated Lunch Box" width="80" height="80" />
+              <div>
+                <h3>Insulated Lunch Box</h3>
+                <div class="qty" aria-label="Quantity for Insulated Lunch Box">
+                  <button type="button" data-act="minus" aria-label="Decrease quantity">−</button>
+                  <input type="number" min="1" max="99" value="2" aria-label="Quantity" />
+                  <button type="button" data-act="plus" aria-label="Increase quantity">+</button>
+                </div>
+              </div>
+              <div><strong class="line-total">$49.00</strong></div>
+            </article>
+          </div>
+
+          <aside class="summary" aria-labelledby="summary-heading">
+            <h3 id="summary-heading">Order Summary</h3>
+            <p>Subtotal: <strong class="cart-total">$78.99</strong></p>
+            <p>Shipping: <strong>Calculated at checkout</strong></p>
+            <button class="btn" style="width:100%">Checkout</button>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 AquaMart — Built with semantic HTML, responsive CSS Grid & Flexbox.</p>
+    </footer>
+  </div>
+
+  <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

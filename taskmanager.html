@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task Manager</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.container{
+    width:400px;
+    background:#fff;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+.input-box{
+    display:flex;
+    gap:10px;
+}
+
+input{
+    flex:1;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    color:#fff;
+    background:#007bff;
+    transition:.3s;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#f4f4f4;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:8px;
+}
+
+.task{
+    flex:1;
+    cursor:pointer;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.delete{
+    background:#dc3545;
+    margin-left:10px;
+}
+
+.delete:hover{
+    background:#b52a37;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>📝 Task Manager</h1>
+
+    <div class="input-box">
+        <input type="text" id="taskInput" placeholder="Enter a task">
+        <button onclick="addTask()">Add</button>
+    </div>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script>
+let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+
+function saveTasks(){
+    localStorage.setItem("tasks", JSON.stringify(tasks));
+}
+
+function displayTasks(){
+    const taskList = document.getElementById("taskList");
+    taskList.innerHTML = "";
+
+    tasks.forEach((task,index)=>{
+        const li = document.createElement("li");
+
+        const span = document.createElement("span");
+        span.className = "task";
+        span.textContent = task.text;
+
+        if(task.completed){
+            span.classList.add("completed");
+        }
+
+        span.onclick = () =>{
+            tasks[index].completed = !tasks[index].completed;
+            saveTasks();
+            displayTasks();
+        };
+
+        const delBtn = document.createElement("button");
+        delBtn.textContent = "Delete";
+        delBtn.className = "delete";
+
+        delBtn.onclick = ()=>{
+            tasks.splice(index,1);
+            saveTasks();
+            displayTasks();
+        };
+
+        li.appendChild(span);
+        li.appendChild(delBtn);
+        taskList.appendChild(li);
+    });
+}
+
+function addTask(){
+    const input = document.getElementById("taskInput");
+    const text = input.value.trim();
+
+    if(text === ""){
+        alert("Please enter a task.");
+        return;
+    }
+
+    tasks.push({
+        text:text,
+        completed:false
+    });
+
+    input.value="";
+    saveTasks();
+    displayTasks();
+}
+
+document.getElementById("taskInput").addEventListener("keypress",function(e){
+    if(e.key==="Enter"){
+        addTask();
+    }
+});
+
+displayTasks();
+</script>
+
+</body>
+</html>

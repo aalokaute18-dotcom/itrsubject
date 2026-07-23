@@ -1,0 +1,127 @@
+arithmetic
+assignment
+increment/decrement
+==========================
+comparison =it will compare two values and return
+
+boolean value will either true or false
+be the output
+---------------------------------
+Symabols:: <, >, <=, >=,  ==, ===, !=
+one operator requires only two inputs
+it will always return single o/p in form of true or false
+
+
+let a = 10;
+let b= 5;
+let c = a<b; // less than
+let d = a>b; // greater than
+console.log("less than operator::"+c+" greater than operator:"+d)
+// <= less than equal to
+// >= greater than equal to 
+let e = 45;
+let f = 50;
+let res1= (e<=f) // true
+console.log("less than equals to ::"+res1);
+let res2 = (e>=f) // false
+console.log("greater than equals to ::"+res2);
+console.log(res1 == res2);//false
+=== it will check your data-type
+let a1 =55;
+let b1 ='55';
+console.log(a1==b1);// true
+console.log(a1===b1);// false
+let str1 = "bright"
+let str2 = 'brite';
+console.log(str1 != str2);// true
+
+
+============================
+
+10>5 || true
+a<b => false 
+
+
+less than a<b 
+greater than > 
+less than equal to <= 
+greater than equal to >= 
+not equal to != 
+equals to ==
+triple equal to === value as well as type
+c = 5 , d ='5'
+==============================
+Program -> comparision.js
+// comparision operators
+// <,>,<=,>=,==, === , !=
+let a = 10.55;
+let b = 10.25;
+let result1 = a<b;
+console.log("check for less than :"+ result1);//false
+let result2 = a>b;
+console.log("check for greater than ::"+result2);//true
+let c = 40;
+let d = 50
+let res3 = (c<=d);
+console.log("less than equal to: "+res3);//true
+let res4 =( c>=d);
+console.log("greater than equal to"+res4);//false
+
+var str1="bright"
+var str2="bright1"
+console.log("equal to ::"+str1==str2);//false
+console.log("not equal to "+ str1!=str2);//true
+
+const a1 =55;
+const b1 = '55';
+console.log("equal to operator!!");//true
+
+console.log(a1===b1);//false
+
+================================
+
+logical operators :: AND(&&), OR(||), NOT (!)
+it required atleast more than 1 expression as input 
+a= 10;
+b= 11;
+c = a<b //true
+d = b>a //true
+    
+eg. c && d =>   true  !(c && d) => false
+    c || d =>  true    (c && d)|| (c || d)
+      !c =>    false
+
+AND(&&):: both values should be the true, then only we will have
+true result otherwise false result
+like multiplication
+inp1 inp2  o/p
+0(f)  0(f)  0(f)    0* 0 =>0
+1(t)   0(f)  0(f)  1* 0 =>0
+0     1     0
+1     1     1          
+
+OR(||) :: ATLEAST ONE VALUE SHOULD BE TRUE then op will be 
+true otherwise false
+|| like addition
+inp1 inp2 o/p
+0     0     0
+1     0     1
+0     1     1
+1     1     1
+
+ 
+NOT ! :: it will return true for false condition & 
+vice-versa
+
+inp3 op
+1     0
+0     1
+
+==============
+
+fyRes= true
+secRes = true
+
+
+
+

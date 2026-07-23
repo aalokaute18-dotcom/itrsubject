@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Microsecond Stopwatch</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f9fafb;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:420px;
+    max-width:95%;
+    text-align:center;
+    background:#1f2937;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 0 20px rgba(0,0,0,.4);
+}
+
+h1{
+    margin-top:0;
+}
+
+#display{
+    font-size:2.4rem;
+    font-family:Consolas,monospace;
+    margin:20px 0;
+    color:#22c55e;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+button{
+    padding:12px 18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    color:white;
+    transition:.2s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#start{background:#16a34a;}
+#lap{background:#2563eb;}
+#reset{background:#dc2626;}
+
+.laps{
+    margin-top:25px;
+    max-height:300px;
+    overflow:auto;
+    text-align:left;
+}
+
+.lap{
+    display:flex;
+    justify-content:space-between;
+    padding:8px 12px;
+    border-bottom:1px solid #374151;
+    font-family:monospace;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>  ⌚ Stopwatch</h1>
+
+<div id="display">00:00:00.00</div>
+
+<div class="buttons">
+<button id="start">Start</button>
+<button id="lap">Lap</button>
+<button id="reset">Reset</button>
+</div>
+
+<div class="laps" id="laps"></div>
+
+</div>
+
+<script>
+let running = false;
+let startTime = 0;
+let elapsed = 0;
+let animationId = null;
+let lapCount = 1;
+
+const display = document.getElementById("display");
+const laps = document.getElementById("laps");
+const startBtn = document.getElementById("start");
+
+function format(ms){
+
+    const totalSeconds = ms / 1000;
+
+    const hours = Math.floor(totalSeconds / 3600);
+    const minutes = Math.floor((totalSeconds % 3600)/60);
+    const seconds = Math.floor(totalSeconds % 60);
+
+    const micros = Math.floor((ms % 100) * 1);
+
+    return (
+        String(hours).padStart(2,'0') + ":" +
+        String(minutes).padStart(2,'0') + ":" +
+        String(seconds).padStart(2,'0') + "." +
+        String(micros).padStart(2,'0')
+    );
+}
+
+function update(){
+
+    if(running){
+        elapsed = performance.now() - startTime;
+        display.textContent = format(elapsed);
+        animationId = requestAnimationFrame(update);
+    }
+
+}
+
+startBtn.onclick = function(){
+
+    if(!running){
+
+        running = true;
+        startTime = performance.now() - elapsed;
+        startBtn.textContent = "Pause";
+        update();
+
+    }else{
+
+        running = false;
+        cancelAnimationFrame(animationId);
+        startBtn.textContent = "Start";
+
+    }
+
+};
+
+document.getElementById("reset").onclick = function(){
+
+    running = false;
+    cancelAnimationFrame(animationId);
+
+    elapsed = 0;
+    lapCount = 1;
+
+    display.textContent = "00:00:00.00";
+    laps.innerHTML = "";
+    startBtn.textContent = "Start";
+
+};
+
+document.getElementById("lap").onclick = function(){
+
+    if(!running) return;
+
+    const row = document.createElement("div");
+    row.className = "lap";
+
+    row.innerHTML = `
+        <span>Lap ${lapCount++}</span>
+        <span>${format(elapsed)}</span>
+    `;
+
+    laps.prepend(row);
+
+};
+</script>
+
+</body>
+</html>

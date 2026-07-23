@@ -1,0 +1,133 @@
+loops::
+
+task to print :: hi
+times = 10 // limit 
+
+start / condn/limit/end / incr/decr
+----------------------------------
+while loop syntax:: 
+
+let start;
+while(condn){
+//body
+//increm/decrm
+
+}
+------------------------
+reverse numbers
+10,9,8,7,....,1
+
+let itr = 10 
+while(itr>0){
+console.log(itr);
+itr=itr-1;
+}
+iteration 1: 10, itr=9
+iteration 2: 9, itr =8
+iteration 3: 8, itr = 7
+iteration 4: 7, itr = 6
+iteration 5: 6, itr = 5
+iteration 6: 5, itr = 4
+iteration 7: 4, itr = 3
+iteration 8: 3, itr = 2
+iteration 9: 2, itr = 1
+iteration 10: 1, itr = 0
+================================
+
+
+
+let start = 1; 
+let end = 100;
+let countEven=0;
+let countOdd=0;
+
+while(start<=end){
+console.log(start);
+if(start%2==0){
+  countEven = countEven+1;
+} else {
+   countOdd =countOdd+1;
+}
+start =start+1;
+}
+console.log("count of even nums in 1 to 100"+countEven);
+console.log("count of ODD nums in 1 to 100"+countOdd);
+// ==== HW ===
+find the prime numbers in 1 to 100
+:: 2,3,5,7,11,13,17,19,23,29, 31, 37,....,100
+count of prime numbers
+===============
+for loop:::
+for(start/end; cond/limit; incre/decrement){
+//body
+}
+---------------------
+for(let i=1;i<=100;i++){
+console.log(i);
+}
+===========================
+
+ let itr = 1;
+ while(itr<=10){ //entry controlled loop
+console.log(itr+"::Hello, World!"); //body
+ itr = itr+1;
+ }
+Array||string :: 
+ let str1="Brigth infotech latur";
+ let countT =0;
+let i=0;
+ while( i<str1.length){
+     if(str1[i]=="t"){
+        countT=countT+1;
+    }
+    i=i+1;
+ }
+ console.log("T is given string is:"+countT);
+ console.log(str1);
+ let itr = 10 
+ while(itr>0){
+console.log(itr);
+ itr=itr-2;
+ }
+=====================
+ let tab19 = 19;
+let itr=1;
+ while(itr<=10){
+    console.log(`${tab19} * ${itr} = ${tab19 * itr}`)
+     itr=itr+1;
+ }
+let start = 1; 
+let end = 100;
+let countEven=0;
+let countOdd=0;
+
+while(start<=end){
+console.log(start);
+if(start%2==0){
+  countEven = countEven+1;
+} else {
+   countOdd =countOdd+1;
+}
+start =start+1;
+}
+console.log("count of even nums in 1 to 100::"+countEven);
+console.log("count of ODD nums in 1 to 100::"+countOdd);
+let countEven=0;
+let countOdd=0;
+for(let i=1;i<=100;i++){
+console.log(i);
+if(i%2==0){
+    countEven = countEven+1;
+    } else {
+        countOdd =countOdd+1;
+        }
+}
+ console.log("count of even nums in 1 to 100::"+countEven);
+ console.log("count of ODD nums in 1 to 100::"+countOdd);
+Array:: collection of similar data items
+let array1 = ['mon','tue','wed','thur','fri','sat','sun'];
+for(let i=0;i<array1.length;i++){
+    console.log("elements rank is::"+i+" for element "+array1[i].toUpperCase());
+}
+
+

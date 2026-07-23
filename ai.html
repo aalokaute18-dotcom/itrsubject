@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Tools</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+    background:#878888;
+    color:#fff;
+}
+
+/* Header */
+
+header{
+    background:#111214;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#58a6ff;
+}
+
+nav a{
+    text-decoration:none;
+    color:#ddd;
+    margin-left:25px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#58a6ff;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    
+}
+
+.hero h1{
+    font-size:50px;
+    color: #111214;
+}
+
+.hero p{
+    color:#150707;
+    margin:20px auto;
+    max-width:700px;
+}
+
+.search{
+    width:60%;
+    max-width:700px;
+    padding:16px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    margin-top:20px;
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+.btn{
+    text-decoration:none;
+    display:inline-block;
+    padding:14px 30px;
+    border-radius:8px;
+    margin:10px;
+    font-weight:600;
+}
+
+.primary{
+    background:#238636;
+    color:white;
+}
+
+.secondary{
+    border:2px solid #58a6ff;
+    color:#58a6ff;
+}
+
+/* Categories */
+
+.section{
+    padding:70px 8%;
+}
+
+.section h2{
+    margin-bottom:30px;
+    color: #111214;
+}
+
+.categories{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.category{
+    background:#161b22;
+    padding:30px;
+    text-align:center;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.category:hover{
+    transform:translateY(-8px);
+    background:#1f2937;
+}
+
+/* Cards */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#161b22;
+    border-radius:12px;
+    padding:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:60px;
+    height:60px;
+    border-radius:10px;
+}
+
+.card h3{
+    margin:15px 0 10px;
+}
+
+.card p{
+    color:#bbb;
+    font-size:14px;
+}
+
+.info{
+    display:flex;
+    justify-content:space-between;
+    margin:18px 0;
+    color:#58a6ff;
+}
+
+.install{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#238636;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* Footer */
+
+footer{
+    background:#161b22;
+    text-align:center;
+    padding:30px;
+    color:#888;
+    margin-top:50px;
+}
+</style>
+
+</head>
+<body>
+    <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    background: skyblue;
+}
+
+/* Navbar */
+
+.navbar{
+    width:100%;
+    height:70px;
+    background:#252526;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 60px;
+    border-bottom:1px solid #3c3c3c;
+}
+
+/* Logo */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#fff;
+    font-size:24px;
+    font-weight:600;
+}
+
+.logo img{
+    width:40px;
+}
+
+/* Links */
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+.nav-links a{
+    color:#d4d4d4;
+    text-decoration:none;
+    font-size:16px;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#0e9eff;
+}
+
+/* Search */
+
+.search-box{
+    width:520px;
+    display:flex;
+    align-items:center;
+    background:#333;
+    border-radius:6px;
+    padding:10px 15px;
+}
+
+.search-box i{
+    color:#888;
+}
+
+.search-box input{
+    width:100%;
+    background:none;
+    border:none;
+    outline:none;
+    color:white;
+    margin-left:10px;
+    font-size:15px;
+}
+
+/* Button */
+
+.signin-btn{
+    background:#0078d4;
+    color:white;
+    border:none;
+    padding:10px 22px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:15px;
+    transition:.3s;
+}
+
+.signin-btn:hover{
+    background:#0098ff;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.navbar{
+    flex-wrap:wrap;
+    height:auto;
+    padding:20px;
+    gap:20px;
+}
+
+.nav-links{
+    width:100%;
+    justify-content:center;
+}
+
+.search-box{
+    width:100%;
+}
+
+}
+</style>
+<nav class="navbar">
+
+    <div class="logo">
+        <img src="image/image.jpeg" alt="VS Code">
+        <span> VS Code | Marketplace</span>
+    </div>
+
+    <a href="C:\bright infotech\market\sign in .html">
+       <button class="signin-btn">Sign In</button>
+    </a>
+</nav>
+<center>
+<nav class="navbar">
+ <ul  style = " font-color: rgb(198, 54, 54);" class="nav-links" >
+   
+        <li><a href="file:///C:/bright%20infotech/market/market.html">Visual stdio </a></li>
+        <li><a href="file:///C:/bright%20infotech/market/market.html">Visual stdio code </a></li>
+        <li><a href="C:\bright infotech\market\AZURE devops.html">Azure devops</a></li>
+        <li><a href="C:\bright infotech\market\subscription.html">Subscription</a></li>
+    </ul>
+ </nav>
+ </center>
+
+
+<header>
+
+<div class="logo">AI Tools</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Categories</a>
+<a href="#">Trending</a>
+<a href="#">Developers</a>
+<a href="#">Login</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Discover the Best AI Tools</h1>
+
+<p>
+Browse thousands of AI tools, coding assistants, image generators,
+chatbots, productivity apps and much more.
+</p>
+
+<input class="search" type="text" placeholder="🔍 Search AI tools...">
+
+<div class="buttons">
+<a href="#" class="btn primary">Explore Marketplace</a>
+<a href="#" class="btn secondary">Publish AI Tool</a>
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Categories</h2>
+
+<div class="categories">
+
+<div class="category">
+<h3>💻 Coding</h3>
+</div>
+
+<div class="category">
+<h3>✍️ Writing</h3>
+</div>
+
+<div class="category">
+<h3>🎨 Image AI</h3>
+</div>
+
+<div class="category">
+<h3>🎥 Video AI</h3>
+</div>
+
+<div class="category">
+<h3>🤖 Chatbots</h3>
+</div>
+
+<div class="category">
+<h3>📊 Productivity</h3>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Featured AI Tools</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="image/chatgpt.jpg" alt="">
+<h3>CodeGPT</h3>
+<p>AI coding assistant for developers.</p>
+
+<div class="info">
+<span>⭐ 4.9</span>
+<span>2.1M Downloads</span>
+</div>
+
+<button class="install">Install</button>
+
+</div>
+
+<div class="card">
+<img src="image/aiwriter.png" alt="">
+<h3>AI Writer Pro</h3>
+<p>Create blogs, emails and articles instantly.</p>
+
+<div class="info">
+<span>⭐ 4.8</span>
+<span>890K Downloads</span>
+</div>
+
+<button class="install">Install</button>
+
+</div>
+
+<div class="card">
+<img src="image/vision.jpg" alt="">
+<h3>Vision AI</h3>
+<p>Generate stunning AI images in seconds.</p>
+
+<div class="info">
+<span>⭐ 4.7</span>
+<span>620K Downloads</span>
+</div>
+
+<button class="install">Install</button>
+
+</div>
+
+<div class="card">
+<img src="image/smart.jpg" alt="">
+<h3>Smart Chat</h3>
+<p>Advanced AI chatbot with powerful reasoning.</p>
+
+<div class="info">
+<span>⭐ 4.9</span>
+<span>1.5M Downloads</span>
+</div>
+
+<button class="install">Install</button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 AI Marketplace | Inspired by Modern Developer Marketplaces</p>
+
+</footer>
+
+</body>
+</html>

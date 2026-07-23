@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VS Code Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    background: skyblue;
+}
+
+/* Navbar */
+
+.navbar{
+    width:100%;
+    height:70px;
+    background:#252526;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 60px;
+    border-bottom:1px solid #3c3c3c;
+}
+
+/* Logo */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#fff;
+    font-size:24px;
+    font-weight:600;
+}
+
+.logo img{
+    width:40px;
+}
+
+/* Links */
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+.nav-links a{
+    color:#d4d4d4;
+    text-decoration:none;
+    font-size:16px;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#0e9eff;
+}
+
+/* Search */
+
+.search-box{
+    width:520px;
+    display:flex;
+    align-items:center;
+    background:#333;
+    border-radius:6px;
+    padding:10px 15px;
+}
+
+.search-box i{
+    color:#888;
+}
+
+.search-box input{
+    width:100%;
+    background:none;
+    border:none;
+    outline:none;
+    color:white;
+    margin-left:10px;
+    font-size:15px;
+}
+
+/* Button */
+
+.signin-btn{
+    background:#0078d4;
+    color:white;
+    border:none;
+    padding:10px 22px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:15px;
+    transition:.3s;
+}
+
+.signin-btn:hover{
+    background:#0098ff;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.navbar{
+    flex-wrap:wrap;
+    height:auto;
+    padding:20px;
+    gap:20px;
+}
+
+.nav-links{
+    width:100%;
+    justify-content:center;
+}
+
+.search-box{
+    width:100%;
+}
+
+}
+</style>
+<nav class="navbar">
+
+    <div class="logo">
+        <img src="image/image.jpeg" alt="VS Code">
+        <span> VS Code | Marketplace</span>
+    </div>
+
+    <a href="C:\bright infotech\market\sign in .html">
+       <button class="signin-btn">Sign In</button>
+    </a>
+</nav>
+<center>
+<nav class="navbar">
+ <ul  style = " font-color: rgb(198, 54, 54);" class="nav-links" >
+   
+        <li><a href="file:///C:/bright%20infotech/market/market.html">Visual stdio </a></li>
+        <li><a href="file:///C:/bright%20infotech/market/market.html">Visual stdio code </a></li>
+        <li><a href="C:\bright infotech\market\AZURE devops.html">Azure devops</a></li>
+        <li><a href="C:\bright infotech\market\subscription.html">Subscription</a></li>
+    </ul>
+ </nav>
+ </center>
+
+<br>
+<h1> <strong> <center> Extensions For Visual Studio Code </center> </strong> </h1>
+<br>
+<br>
+<center>
+ <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input type="text" placeholder="Search Extensions">
+    </div>
+</center>
+
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+background:#878888;
+color: rgb(17, 7, 7);
+}
+
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:#6e7e95;
+    border:1px solid #30363d;
+    padding:20px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 15px #007acc;
+}
+
+.icon{
+    width:60px;
+    height:60px;
+    background:#007acc;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.card h2{
+    font-size:22px;
+}
+
+.card p{
+    color:#aaa;
+    margin:10px 0;
+}
+
+.rating{
+    color:gold;
+}
+
+
+.category{
+    display:inline-block;
+    background:#30363d;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:12px;
+}
+button{
+    margin-top:15px;
+    width:100%;
+    padding:10px;
+    background:#007acc;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+
+button:hover{
+    background:#005a9e;
+}
+
+</style>
+<br>
+<pre>
+<p> <font size="6"> Featured </font> </p>
+</pre>
+	
+<div class="container">
+<section>
+
+<div class="card">
+<div class="icon">🐍</div>
+<h2>Python</h2>
+<p>Microsoft</p>
+<span class="category">Programming</span>
+<div class="rating">★★★★★</div>
+<button>Install</button>
+</div>
+
+<p> <font size="6"> Most popular </font> </p>
+
+<div class="card">
+<div class="icon">C</div>
+<h2>C/C++</h2>
+<p>Microsoft</p>
+<span class="category">Programming</span>
+<div class="rating">★★★★★</div>
+<button>Install</button>
+</div>
+<p> <font size="6"> Recently Added </font> </p>
+
+
+<div class="card">
+<div class="icon">☕</div>
+<h2>Extension Pack for Java</h2>
+<p>Microsoft</p>
+<span class="category">Java</span>
+<div class="rating">★★★★★</div>
+<button>Install</button>
+</div>
+
+<p> <font size="6"> Most Rating </font> </p>
+
+<div class="card">
+<div class="icon">JS</div>
+<h2>JavaScript ES6 Snippets</h2>
+<p>Developer Tools</p>
+<span class="category">Web</span>
+<div class="rating">★★★★☆</div>
+<button>Install</button>
+</div>
+
+</section>
+<section>
+
+<div class="card">
+<div class="icon">🌐</div>
+<h2>Live Server</h2>
+<p>Web Development</p>
+<span class="category">HTML/CSS</span>
+<div class="rating">★★★★★</div>
+<button>Install</button>
+</div>
+
+<br>
+<br>
+<div class="card">
+<div class="icon">✨</div>
+<h2>Prettier</h2>
+<p>Code Formatter</p>
+<span class="category">Tools</span>
+<div class="rating">★★★★★</div>
+<button>Install</button>
+</div>
+<br>
+<br>
+<div class="card">
+<div class="icon">G</div>
+<h2>GitLens</h2>
+<p>Git Extension</p>
+<span class="category">Developer Tools</span>
+<div class="rating">★★★★★</div>
+<button>Install</button>
+</div>
+<br>
+<br>
+<div class="card">
+<div class="icon">🐳</div>
+<h2>Docker</h2>
+<p>Container Support</p>
+<span class="category">DevOps</span>
+<div class="rating">★★★★☆</div>
+<button>Install</button>
+</div>
+
+</section>
+
+
+<section>
+
+
+
+<div class="card">
+<div class="icon">SQL</div>
+<h2>SQLTools</h2>
+<p>Database Management</p>
+<span class="category">Database</span>
+<div class="rating">★★★★☆</div>
+<button>Install</button>
+</div>
+<br>
+<br>
+<div class="card">
+<div class="icon">🍃</div>
+<h2>MongoDB</h2>
+<p>Database Extension</p>
+<span class="category">Database</span>
+<div class="rating">★★★★★</div>
+<button>Install</button>
+</div>
+<br>
+<br>
+<div class="card">
+<div class="icon">🎨</div>
+<h2>Material Icon Theme</h2>
+<p>File Icons</p>
+<span class="category">Theme</span>
+<div class="rating">★★★★★</div>
+<button>Install</button>
+</div>
+<br>
+<br>
+<div class="card">
+<div class="icon">AI</div>
+<h2>GitHub Copilot</h2>
+<p>AI Coding Assistant</p>
+<span class="category">AI Tools</span>
+<div class="rating">★★★★★</div>
+<button>Install</button>
+</div>
+</section>
+
+
+<section>
+
+
+<div class="card">
+<div class="icon">⚡</div>
+<h2>Code Runner</h2>
+<p>Run Code Quickly</p>
+<span class="category">Programming</span>
+<div class="rating">★★★★★</div>
+<button>Install</button>
+</div>
+<br>
+<br>
+<div class="card">
+<div class="icon">🐦</div>
+<h2>Flutter</h2>
+<p>Mobile App Development</p>
+<span class="category">Framework</span>
+<div class="rating">★★★★★</div>
+<button>Install</button>
+</div>
+<br>
+<br>
+<div class="card">
+<div class="icon">💎</div>
+<h2>Rust Analyzer</h2>
+<p>Rust Programming</p>
+<span class="category">Programming</span>
+<div class="rating">★★★★☆</div>
+<button>Install</button>
+</div>
+</section>
+
+</div>
+
+
+<p> <Strong> <font size="6"> Filtered by category / Collection </font> </strong> </p>
+
+<div class=" container">
+<a href=" C:\bright infotech\market\ai.html">
+      <button> AI </button>
+</a>
+
+<a href=" C:\bright infotech\market\database.html">
+      <button> Database </button>
+</a>
+
+<a href=" C:\bright infotech\market\programming.html">
+      <button> Programming </button>
+</a>
+
+<a href=" C:\bright infotech\market\themes.html">
+      <button> Themes </button>
+</a>
+
+<a href=" C:\bright infotech\market\tools.html">
+      <button> Tools </button>
+</a>
+
+<a href=" C:\bright infotech\market\webd.html">
+      <button> Web Development </button>
+</a>
+
+</div>
+
+</body>
+</html>
